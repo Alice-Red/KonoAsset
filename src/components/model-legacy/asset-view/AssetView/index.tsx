@@ -46,6 +46,15 @@ export const AssetView: FC<Props> = ({
         />
       )}
       <div className="flex-1 min-h-0" ref={layoutDivRef}>
+        {displayStyle === 'Detail' && (
+          <AssetGridView
+            layoutDivRef={layoutDivRef}
+            sortedAssetSummary={sortedAssetSummary}
+            openSelectUnitypackageDialog={openSelectUnitypackageDialog}
+            openDataManagementDialog={openDataManagementDialog}
+            openEditAssetDialog={openEditAssetDialog}
+          />
+        )}
         {displayStyle === 'Grid' && (
           <AssetGridView
             layoutDivRef={layoutDivRef}

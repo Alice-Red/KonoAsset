@@ -22,6 +22,13 @@ export const StatusBarOptionLayoutSection: FC<Props> = ({
         {t('mainnavbar:size-settings:title')}
       </Label>
       <StatusBarOptionSelectButton
+        value="Detail"
+        setter={setValue}
+        current={value}
+      >
+        {t('mainnavbar:size-settings:detail')}
+      </StatusBarOptionSelectButton>
+      <StatusBarOptionSelectButton
         value="GridLarge"
         setter={setValue}
         current={value}
